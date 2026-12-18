@@ -176,3 +176,7 @@ h3 { margin: 0 0 6px; font-size: 1.12rem; letter-spacing: -0.01em; }
   color: var(--accent); opacity: 0.75; transition: opacity 0.2s;
 }
 .features li:hover .more { opacity: 1; }
+
+/* 404 page */
+.hero.not-found { min-height: calc(100vh - 68px - 80px); display: flex; align-items: center; }
+.hero.not-found .wrap { width: 100%; }
